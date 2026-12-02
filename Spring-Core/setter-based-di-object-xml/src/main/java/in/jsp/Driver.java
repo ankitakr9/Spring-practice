@@ -1,0 +1,22 @@
+package in.jsp;
+
+
+import org.springframework.beans.factory.BeanFactory;
+import org.springframework.context.support.ClassPathXmlApplicationContext;
+
+public class Driver {
+
+    public static void main(String[] args) {
+
+        BeanFactory bf =
+                new ClassPathXmlApplicationContext("config.xml");
+
+        Car car = (Car) bf.getBean("myCar");
+
+        System.out.println(car.getBrand());
+
+        System.out.println(car.getEngine().getType());
+
+        System.out.println(car.getEngine().getCc());
+    }
+}
