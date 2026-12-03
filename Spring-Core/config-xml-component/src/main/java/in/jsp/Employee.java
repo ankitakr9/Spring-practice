@@ -1,0 +1,28 @@
+package in.jsp;
+
+import org.springframework.stereotype.Component;
+
+@Component
+public class Employee {
+	public String getName() {
+		return name;
+	}
+	public void setName(String name) {
+		this.name = name;
+	}
+	public int getEmpId() {
+		return empId;
+	}
+	public void setEmpId(int empId) {
+		this.empId = empId;
+	}
+	public double getSalary() {
+		return salary;
+	}
+	public void setSalary(double salary) {
+		this.salary = salary;
+	}
+	private String name;
+	private int empId;
+	private double salary;
+}
