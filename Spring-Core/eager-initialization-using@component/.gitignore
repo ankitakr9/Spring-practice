@@ -1,0 +1,12 @@
+# Compiled Java files
+*.class
+bin/
+
+# Build directories
+target/
+
+# IDE temporary files
+.metadata/
+
+# Logs
+*.log
